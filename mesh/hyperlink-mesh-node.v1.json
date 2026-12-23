@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "hyperlink-mesh-node/1",
+  "nodeId": "nexus.ledger",
+  "nodeType": "repository",
+  "repository": "NexusCryptic/The-Ledger",
+  "owner": "NexusCryptic",
+  "canonicalUri": "https://github.com/NexusCryptic/The-Ledger",
+  "moduleVersion": "1.0.0",
+  "apiVersion": "nexus-mesh/2",
+  "description": "The-Ledger repository with an inspected nexus-mesh/2 receiver that validates events and emits receipt-only artifacts.",
+  "dependencies": [],
+  "capabilities": [],
+  "endpoints": [],
+  "lifecycle": "discovered",
+  "verification": {
+    "status": "unknown",
+    "evidence": [
+      "https://github.com/NexusCryptic/The-Ledger/blob/main/.github/workflows/nexus-mesh-receive.yml"
+    ]
+  },
+  "metadata": {
+    "manifestRevision": "1.0.0",
+    "defaultBranch": "main",
+    "meshIntegration": "repository-dispatch-receipt-only",
+    "transportProtocol": "nexus-mesh/2",
+    "capabilityAdvertisement": "none",
+    "remoteExecution": false,
+    "activation": "disabled-pending-contract-and-owner-review"
+  }
+}
